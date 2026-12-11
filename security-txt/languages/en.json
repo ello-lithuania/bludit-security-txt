@@ -1,0 +1,23 @@
+{
+	"plugin-data": {
+		"name": "security.txt",
+		"description": "Publishes /.well-known/security.txt (RFC 9116), so security researchers know how to report a vulnerability in your site."
+	},
+	"sectxt-published": "Your file is published at",
+	"sectxt-not-published": "The file is not published yet. Add at least one contact and an expiry date, then save.",
+	"sectxt-expiring": "The expiry date has passed or is less than 30 days away. Check the details and set a new date.",
+	"sectxt-contact": "Contact (required)",
+	"sectxt-contact-tip": "One per line, most preferred first: an e-mail address, an https:// page or a tel: number.",
+	"sectxt-expires": "Expires (required)",
+	"sectxt-expires-tip": "After this date the information is considered out of date. Less than a year ahead is recommended.",
+	"sectxt-languages": "Preferred languages",
+	"sectxt-languages-tip": "Language codes separated by commas, for example: en, lt",
+	"sectxt-policy": "Policy",
+	"sectxt-policy-tip": "Optional https:// link to your vulnerability disclosure policy.",
+	"sectxt-encryption": "Encryption",
+	"sectxt-encryption-tip": "Optional https:// link to your public key.",
+	"sectxt-acknowledgments": "Acknowledgments",
+	"sectxt-acknowledgments-tip": "Optional https:// link to the page where you thank reporters.",
+	"sectxt-hiring": "Hiring",
+	"sectxt-hiring-tip": "Optional https:// link to security-related job openings."
+}

@@ -1,0 +1,23 @@
+{
+	"plugin-data": {
+		"name": "security.txt",
+		"description": "Paskelbia /.well-known/security.txt (RFC 9116), kad saugumo tyrėjai žinotų, kaip pranešti apie svetainės pažeidžiamumą."
+	},
+	"sectxt-published": "Failas paskelbtas adresu",
+	"sectxt-not-published": "Failas dar nepaskelbtas. Įrašykite bent vieną kontaktą bei galiojimo datą ir išsaugokite.",
+	"sectxt-expiring": "Galiojimo data praėjo arba iki jos liko mažiau nei 30 dienų. Patikrinkite duomenis ir nustatykite naują datą.",
+	"sectxt-contact": "Kontaktas (privaloma)",
+	"sectxt-contact-tip": "Po vieną eilutėje, svarbiausias pirmas: el. pašto adresas, https:// puslapis arba tel: numeris.",
+	"sectxt-expires": "Galioja iki (privaloma)",
+	"sectxt-expires-tip": "Po šios datos informacija laikoma pasenusia. Rekomenduojama mažiau nei metai.",
+	"sectxt-languages": "Pageidaujamos kalbos",
+	"sectxt-languages-tip": "Kalbų kodai, atskirti kableliais, pvz.: lt, en",
+	"sectxt-policy": "Taisyklės",
+	"sectxt-policy-tip": "Neprivaloma https:// nuoroda į pažeidžiamumų pranešimo taisykles.",
+	"sectxt-encryption": "Šifravimas",
+	"sectxt-encryption-tip": "Neprivaloma https:// nuoroda į viešąjį raktą.",
+	"sectxt-acknowledgments": "Padėkos",
+	"sectxt-acknowledgments-tip": "Neprivaloma https:// nuoroda į puslapį, kuriame dėkojate pranešusiems.",
+	"sectxt-hiring": "Darbo skelbimai",
+	"sectxt-hiring-tip": "Neprivaloma https:// nuoroda į su saugumu susijusius darbo pasiūlymus."
+}
