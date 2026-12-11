@@ -112,12 +112,29 @@ class pluginSecurityTxt extends Plugin {
 			$line = trim($line);
 			if (filter_var($line, FILTER_VALIDATE_EMAIL)) {
 				$list[] = 'mailto:'.$line;
-			} elseif (preg_match('#^(https://|mailto:|tel:)\S+$#i', $line)) {
+			} elseif ($this->isContactUri($line)) {
 				$list[] = $line;
 			}
 		}
 
 		return $list;
+	}
+
+	private function isHttpsUrl($value)
+	{
+		return stripos($value, 'https://') === 0 && filter_var($value, FILTER_VALIDATE_URL) !== false;
+	}
+
+	private function isContactUri($value)
+	{
+		if (stripos($value, 'mailto:') === 0) {
+			return filter_var(substr($value, 7), FILTER_VALIDATE_EMAIL) !== false;
+		}
+		if (stripos($value, 'tel:') === 0) {
+			return preg_match('/^tel:\+?[0-9().-]*[0-9][0-9().-]*$/i', $value) === 1;
+		}
+
+		return $this->isHttpsUrl($value);
 	}
 
 	// Returns an empty string until both required fields (Contact, Expires) are valid
@@ -148,7 +165,7 @@ class pluginSecurityTxt extends Plugin {
 		);
 		foreach ($links as $name=>$field) {
 			$url = $this->value($field);
-			if (preg_match('#^https://\S+$#i', $url)) {
+			if ($this->isHttpsUrl($url)) {
 				$lines[] = $name.': '.$url;
 			}
 		}
